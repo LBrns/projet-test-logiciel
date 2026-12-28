@@ -10,5 +10,4 @@ Playwright (TypeScript), Postman, Jira
 
 - [Sauce Demo : tests fonctionnels](sauce-demo/)
 - [JSONPlaceholder : tests d'API](api-jsonplaceholder/)
-- [Collection Postman (JSONPlaceholder)](api-jsonplaceholder/collection-postman.json)
 - [Tests automatisés Playwright](tests/)
