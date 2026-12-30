@@ -11,7 +11,7 @@ async function seConnecter(page: Page, utilisateur: string) {
 }
 
 // Fonction réutilisable : ajouter le sac à dos puis le retirer
-async function ajouterPuisRetirer(page: Page) {
+async function ajouterPuisRetirerProduit(page: Page) {
   // ajoute le produit au panier
   await page.getByTestId("add-to-cart-sauce-labs-backpack").click();
   // vérifie que l'ajout a fonctionné : la pastille affiche 1
@@ -34,17 +34,19 @@ test.describe("Panier avec standard_user", () => {
     await expect(page.getByTestId("shopping-cart-badge")).toHaveText("1"); // résultat attendu
   });
 
-  test("TC-011 - retirer un produit du panier", async ({ page }) => {
-    await ajouterPuisRetirer(page);
+  test("TC-011 - Retirer un produit du panier depuis la liste des produits", async ({
+    page,
+  }) => {
+    await ajouterPuisRetirerProduit(page);
   });
 });
 
 // Groupe consacré au bug connu
 test.describe("Anomalie connue avec problem_user", () => {
-  test("KAN-4 - le bouton Remove ne retire pas le produit", async ({
+  test("TC-011 - retirer un produit avec problem_user (bug KAN-4)", async ({
     page,
   }) => {
     await seConnecter(page, "problem_user");
-    await ajouterPuisRetirer(page);
+    await ajouterPuisRetirerProduit(page);
   });
 });
