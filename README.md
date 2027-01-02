@@ -11,11 +11,11 @@ Projet personnel de test sur deux applications de démonstration :
 
 **Documents lisibles sans connaissances techniques :**
 
-- [Cas de test](sauce-demo/Cas%20de%20tests%20et%20exécution%20SauceDemo.com%20-%20Feuille%201.pdf)
-- [Rapport de synthèse](sauce-demo/Rapport%20de%20synthèse%20tests%20SauceDemo.com.pdf)
-- [Plan de test](sauce-demo/Plan%20de%20test%20sauceDemo.com.pdf)
-- [Organisation des tests et suivi des anomalies dans Jira](sauce-demo/Jira%20Saucedemo.pdf)
-- [Tests de l'API](api-jsonplaceholder/Postman%20test%20de%20l'API%20jsonplaceholder.typicode.com.pdf)
+- [Plan de test (saucedemo)](sauce-demo/Plan%20de%20test%20sauceDemo.com.pdf)
+- [Cas de test (saucedemo)](sauce-demo/Cas%20de%20tests%20et%20exécution%20SauceDemo.com%20-%20Feuille%201.pdf)
+- [Organisation des tests et suivi des anomalies dans Jira (saucedemo)](sauce-demo/Jira%20Saucedemo.pdf)
+- [Rapport de synthèse (saucedemo)](sauce-demo/Rapport%20de%20synthèse%20tests%20SauceDemo.com.pdf)
+- [Tests de l'API (jsonplaceholder)](api-jsonplaceholder/Postman%20test%20de%20l'API%20jsonplaceholder.typicode.com.pdf)
 
 ## Outils
 
