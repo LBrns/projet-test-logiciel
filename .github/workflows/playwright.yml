@@ -1,0 +1,22 @@
+name: Tests Playwright # nom affiché sur GitHub
+
+on: # quand lancer les tests
+  push:
+    branches: [main] # à chaque push sur main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest # machine Linux temporaire fournie par GitHub
+    steps:
+      - uses: actions/checkout@v6 # récupère ton code
+      - uses: actions/setup-node@v6 # installe Node.js
+        with:
+          node-version: lts/*
+      - run: npm ci # installe les dépendances
+      - run: npx playwright install --with-deps chromium # installe le navigateur
+      - run: npx playwright test --project=chromium # lance les tests
+      - uses: actions/upload-artifact@v5 # conserve le rapport
+        if: ${{ !cancelled() }} # même si un test échoue
+        with:
+          name: playwright-report
+          path: playwright-report/
