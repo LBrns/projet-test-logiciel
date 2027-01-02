@@ -29,7 +29,7 @@ Playwright (TypeScript), Postman, Jira, Git, GitHub Actions
 ## Anomalie détectée
 
 Avec `problem_user`, le bouton **Remove** ne retire pas le produit du panier.
-Le test correspondant est marqué comme échec attendu (`test.fail()`). Le résultat du test apparait donc comme réussi car on s'attend à un échec
+Le test correspondant est marqué comme échec attendu (`test.fail()`). Le résultat du test apparaît donc comme réussi car on s'attend à un échec.
 
 ## Installation
 
