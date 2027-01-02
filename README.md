@@ -3,6 +3,16 @@
 Projet personnel de test sur deux applications de démonstration :
 **SauceDemo** (tests fonctionnels) et **JSONPlaceholder** (tests d'API).
 
+## En Résumé
+
+J'ai vérifié qu'un site marchand de démonstration fonctionne correctement
+(connexion, panier, commande) et j'ai trouvé une anomalie.
+
+**Pour consulter mon travail sans connaissances techniques :**
+
+- [Rapport de synthèse](sauce-demo/Rapport%20de%20synthèse%20tests%20SauceDemo.com.pdf)
+- [Plan de test](sauce-demo/Plan%20de%20test%20sauceDemo.com.pdf)
+
 ## Outils
 
 Playwright (TypeScript), Postman, Jira, Git, GitHub Actions
