@@ -46,6 +46,7 @@ test.describe("Anomalie connue avec problem_user", () => {
   test("TC-011 - retirer un produit avec problem_user (bug KAN-4)", async ({
     page,
   }) => {
+    test.fail();
     await seConnecter(page, "problem_user");
     await ajouterPuisRetirerProduit(page);
   });

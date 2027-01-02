@@ -15,7 +15,7 @@ jobs:
       - run: npm ci # installe les dépendances
       - run: npx playwright install --with-deps chromium # installe le navigateur
       - run: npx playwright test --project=chromium # lance les tests
-      - uses: actions/upload-artifact@v5 # conserve le rapport
+      - uses: actions/upload-artifact@v7 # conserve le rapport
         if: ${{ !cancelled() }} # même si un test échoue
         with:
           name: playwright-report
