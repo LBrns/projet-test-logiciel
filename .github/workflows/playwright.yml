@@ -2,7 +2,7 @@ name: Tests Playwright # nom affiché sur GitHub
 
 on: # quand lancer les tests
   push:
-    branches: [main] # à chaque push sur main
+    branches: [main] # à chaque push sur main les tests se déclenchent
 
 jobs:
   test:

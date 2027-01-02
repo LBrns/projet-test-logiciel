@@ -43,7 +43,7 @@ test.describe("Panier avec standard_user", () => {
 
 // Groupe consacré au bug connu
 test.describe("Anomalie connue avec problem_user", () => {
-  test("TC-011 - retirer un produit avec problem_user (bug KAN-4)", async ({
+  test("TC-013 - Retirer un produit du panier depuis la liste des produits avec l'utilisateur problem_user (bug KAN-4)", async ({
     page,
   }) => {
     test.fail();
