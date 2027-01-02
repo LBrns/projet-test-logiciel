@@ -5,13 +5,17 @@ Projet personnel de test sur deux applications de démonstration :
 
 ## En Résumé
 
-J'ai vérifié qu'un site marchand de démonstration fonctionne correctement
-(connexion, panier, commande) et j'ai trouvé une anomalie.
+- **Site marchand (SauceDemo)** : 17 cas de test manuels sur la connexion, les produits, le panier, la commande et la déconnexion. Une anomalie trouvée.
+- **API (JSONPlaceholder)** : 3 requêtes testées avec Postman, pour vérifier la lecture et la création de données.
+- **Automatisation** : 8 tests Playwright (connexion, panier, API), relancés automatiquement à chaque modification du code.
 
-**Pour consulter mon travail sans connaissances techniques :**
+**Documents lisibles sans connaissances techniques :**
 
+- [Cas de test](sauce-demo/Cas%20de%20tests%20et%20exécution%20SauceDemo.com%20-%20Feuille%201.pdf)
 - [Rapport de synthèse](sauce-demo/Rapport%20de%20synthèse%20tests%20SauceDemo.com.pdf)
 - [Plan de test](sauce-demo/Plan%20de%20test%20sauceDemo.com.pdf)
+- [Organisation des tests et suivi des anomalies dans Jira](sauce-demo/Jira%20Saucedemo.pdf)
+- [Tests de l'API](api-jsonplaceholder/Postman%20test%20de%20l'API%20jsonplaceholder.typicode.com.pdf)
 
 ## Outils
 
