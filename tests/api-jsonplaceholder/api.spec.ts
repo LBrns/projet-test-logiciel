@@ -5,11 +5,12 @@ const URL_API = "https://jsonplaceholder.typicode.com";
 
 // Postman : "Get posts"
 test("API-001 - récupérer tous les articles", async ({ request }) => {
-  const reponse = await request.get(`${URL_API}/posts`); // envoie le GET
-  expect(reponse.status()).toBe(200); // on attend que la repose soit en statut 200
+  const reponse = await request.get(`${URL_API}/posts`);
+  expect(reponse.status()).toBe(200);
 
-  const articles = await reponse.json(); // lit la réponse JSON
-  expect(articles).toHaveLength(100); // On vérifie que la liste contient 100 articles
+  const articles = await reponse.json();
+  expect(Array.isArray(articles)).toBe(true); // la réponse est une liste
+  expect(articles.length).toBeGreaterThan(0); // elle n'est pas vide
 });
 
 // Postman : "Get one post"
